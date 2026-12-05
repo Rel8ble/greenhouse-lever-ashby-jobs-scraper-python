@@ -140,6 +140,23 @@ Fill rates on a 210-job test across all ten platforms: id, title, company, url, 
 - Workday shows relative dates ("Posted 3 Days Ago"); those are converted, "30+ days" is left `null`.
 - Only public job boards are read. Internal or login-only postings are not available.
 
+## More scrapers
+
+Related scrapers by the same author (pay per result, run on your own Apify account):
+
+- [Oracle HCM & Eightfold Jobs Scraper - Rippling, Jobvite, Gem](https://apify.com/rel8ble/enterprise-ats-jobs-scraper)
+- [Remote Jobs Scraper & Aggregator - Remote OK, WWR, Himalayas](https://apify.com/rel8ble/remote-jobs-aggregator) ([Python/Node examples](https://github.com/Rel8ble/remote-jobs-scraper-python))
+- [SEEK Jobs Scraper & API - Australia & NZ Jobs, Salaries](https://apify.com/rel8ble/seek-jobs-scraper) ([Python/Node examples](https://github.com/Rel8ble/seek-jobs-scraper-python))
+- [JobStreet & JobsDB Scraper & API: MY/SG/PH/ID/HK/TH Jobs](https://apify.com/rel8ble/jobstreet-jobsdb-scraper) ([Python/Node examples](https://github.com/Rel8ble/jobstreet-jobsdb-scraper-python))
+- [Dice.com Jobs Scraper - US Tech Jobs, Salaries & Skills API](https://apify.com/rel8ble/dice-jobs-scraper)
+- [Reed.co.uk Jobs Scraper - UK Jobs, Salaries & Recruiters API](https://apify.com/rel8ble/reed-jobs-scraper)
+- [XING Jobs Scraper - DACH Job Ads, Salaries & Hiring API](https://apify.com/rel8ble/xing-jobs-scraper)
+- [Welcome to the Jungle Scraper & API - WTTJ Jobs, Salaries](https://apify.com/rel8ble/welcome-to-the-jungle-scraper)
+- [Y Combinator Scraper & API - YC Companies & Founders](https://apify.com/rel8ble/yc-companies-scraper) ([Python/Node examples](https://github.com/Rel8ble/yc-companies-api-python))
+- [SEC Form D Scraper - Funding Leads, Recently Funded Startups](https://apify.com/rel8ble/sec-form-d-funding-leads-scraper)
+
+All 160+ scrapers: [apify.com/rel8ble](https://apify.com/rel8ble) and the [rel8ble catalog](https://github.com/Rel8ble/rel8ble-scrapers-mcp).
+
 ## Links
 
 - Apify Store: https://apify.com/rel8ble/ats-job-boards-scraper
